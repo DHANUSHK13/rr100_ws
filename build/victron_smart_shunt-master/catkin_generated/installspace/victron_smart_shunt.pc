@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/install
+
+Name: victron_smart_shunt
+Description: Description of victron_smart_shunt
+Version: 0.1.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: message_runtime rospy std_msgs

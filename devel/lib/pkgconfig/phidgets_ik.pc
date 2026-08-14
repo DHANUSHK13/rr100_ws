@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_ik
+Description: Description of phidgets_ik
+Version: 1.0.6
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

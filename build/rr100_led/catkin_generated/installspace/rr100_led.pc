@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/install
+
+Name: rr100_led
+Description: Description of rr100_led
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs nav_msgs rospy std_msgs

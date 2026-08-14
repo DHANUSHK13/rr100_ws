@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node pkg="rr100_led" type="arduino_serial.py" name="arduino_serial_led" output="screen" />
+</launch>

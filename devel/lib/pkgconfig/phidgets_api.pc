@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_api
+Description: Description of phidgets_api
+Version: 1.0.6
+Cflags: -I/home/user/rr100_ws/src/phidget_drivers/phidgets_api/include
+Libs: -L${prefix}/lib -lphidgets_api
+Requires: libphidget22

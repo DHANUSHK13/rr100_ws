@@ -1,0 +1,9 @@
+<launch>
+    <!-- <arg name="udev" default="/dev/ttyUSB0"/> -->
+    <arg name="udev" default="/dev/victron-energy"/>
+
+    <node pkg="victron_smart_shunt" type="vemppt_ros.py" name="vemppt_ros" output="screen" respawn="true">
+        <param name="udev" value="$(arg udev)" />
+	<remap from="/vemppt_ros/info" to="/coulombmeter/battery_data"/>
+    </node>
+</launch>

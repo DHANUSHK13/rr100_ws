@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_analog_outputs
+Description: Description of phidgets_analog_outputs
+Version: 1.0.6
+Cflags: -I/home/user/rr100_ws/src/phidget_drivers/phidgets_analog_outputs/include
+Libs: -L${prefix}/lib -lphidgets_analog_outputs
+Requires: nodelet phidgets_api phidgets_msgs roscpp std_msgs

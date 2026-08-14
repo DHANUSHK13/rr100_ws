@@ -1,0 +1,4 @@
+[submodule "phidget_drivers"]
+	path = phidget_drivers
+	url = git@gitlabholder.GENERATION-ROBOTS.COM:ROS/phidget_drivers.git
+	branch = noetic

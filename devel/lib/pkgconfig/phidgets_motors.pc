@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_motors
+Description: Description of phidgets_motors
+Version: 1.0.6
+Cflags: -I/home/user/rr100_ws/src/phidget_drivers/phidgets_motors/include
+Libs: -L${prefix}/lib -lphidgets_motors
+Requires: nodelet phidgets_api phidgets_msgs roscpp std_msgs

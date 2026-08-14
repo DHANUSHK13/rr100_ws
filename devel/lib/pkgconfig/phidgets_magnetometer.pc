@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_magnetometer
+Description: Description of phidgets_magnetometer
+Version: 1.0.6
+Cflags: -I/home/user/rr100_ws/src/phidget_drivers/phidgets_magnetometer/include
+Libs: -L${prefix}/lib -lphidgets_magnetometer
+Requires: nodelet phidgets_api roscpp sensor_msgs

@@ -1,0 +1,8 @@
+prefix=/home/user/rr100_ws/devel
+
+Name: phidgets_high_speed_encoder
+Description: Description of phidgets_high_speed_encoder
+Version: 1.0.6
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: nodelet phidgets_api phidgets_msgs pluginlib roscpp sensor_msgs
